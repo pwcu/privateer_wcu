@@ -16,7 +16,7 @@ Starting with Vega Strike engine 0.9.x (Asset API Version 2), game data formats 
 | [`script/convert_data.py`](convert_data.py) | *All below* | *All below* | **Master script**: Executes all data converters in sequence. |
 | [`units/parser.py`](../units/parser.py) | `units/units.csv` | `units/units.json` | Parses all 473 unit definitions (ships, planets, bases, upgrades) into the monolithic units array expected by `UnitJSONFactory`. Auto-detects headers and provides guaranteed fallback to canonical schema. |
 | [`script/convert_weapons.py`](convert_weapons.py) | `weapon_list.xml` | `weapons.json` | Converts XML weapon definitions into JSON objects consumed by the engine reload and weapon systems. |
-| [`script/convert_parts.py`](convert_parts.py) | `master_part_list.csv` | `master_part_list.json` | Converts the trade cargo and upgrade parts manifest into JSON conforming to the `Cargo` constructor in `manifest.cpp`. Automatically sets `passenger` and `slave` flags. |
+| [`script/convert_parts.py`](convert_parts.py) | `master_part_list.csv` | `master_part_list.json`<br>`master_ship_list.json`<br>`master_component_list.json`<br>`master_asteroid_list.json` | Converts trade cargo and upgrade parts manifest into 4 segmented JSON manifests matching Vega Strike 0.10.x and Assets-Production standards. Automatically sets `upgrade`, `passenger`, and `slave` flags. |
 
 ### Running the Data Conversion Pipeline
 

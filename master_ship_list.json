@@ -1,0 +1,106 @@
+[
+    {
+        "file": "gothri",
+        "categoryname": "starships/Deprecated",
+        "price": "2500000",
+        "mass": "132",
+        "volume": "2700",
+        "description": "<Ships/Report_Bug>The Kilrathi Gothri can pose a very real threat to any ship in the Gemini Sector.  With its impressive acceleration, it can reach high velocities. When you are facing a Gorthri in combat, you should concentrate on its weak armor.  A few well placed concentrated bursts of gunfire can severely damage this fighter.  However, it is not that easy to close on it.  The Gothri is very maneuverable and can easily down you first with its array of blasters."
+    },
+    {
+        "file": "dralthi",
+        "categoryname": "starships/Deprecated",
+        "price": "1400000",
+        "mass": "197",
+        "volume": "4000",
+        "description": "<Ships/Report_Bug>Most Kilrathi fighters emphasize high velocity and maneuverability, since nearly all Kilrathi pilots rely on aggressive combat strategies. The Dralthi is no exception. With excellent acceleration powers and powerful afterburners, its high velocity allows a Kilrathi pilot to close in on his kill quickly and efficiently. One thing to keep in mind before catching up with your target is that the Dralthi's firepower is rather weak."
+    },
+    {
+        "file": "kamekh",
+        "categoryname": "starships/Deprecated",
+        "price": "8000000",
+        "mass": "216",
+        "volume": "4400",
+        "description": "<Ships/Report_Bug>If you are flying missions in the Clarke Quadrant, you are apt to encounter the Kamekh sooner or later.  This imposing capital ship with its strong armor and heavy weapons loadout is one of the most impressively designed spacecraft in the Gemini sector.  The Kamekh is not only equipped with a sophisticated arsenal of guns ranging from meson blasters to plasma cannons, but it can also effectively down enemy ships with its multiple missiles.  Refer to Survival Tips for effective attack strategies against capital ships."
+    },
+    {
+        "file": "salthi",
+        "categoryname": "starships/Retro",
+        "price": "400000",
+        "mass": "216",
+        "volume": "4400",
+        "description": "<Ships/Kilrathi_Retro>The Retros, being by their nature not given to grand industrialization, rely on a small number of hidden facilities and sympathetic manufacturing plants to supply them with ships. The Salthi bears the distinction of being the only class of spacecraft officially sanctioned by the reverend Jones, who, when presented with its initial designs just over a year ago, said that prayer had revealed to her that that this was to be the 'shepherds crook' by which man's sins would be constrained. Inexpensive, even at the time of its introduction, the Salthi remains a utilitarian craft well suited to the production schedules of backwater worlds."
+    },
+    {
+        "file": "tarsus.blank",
+        "categoryname": "starships/Merchant/Light",
+        "price": "28000",
+        "mass": "250",
+        "volume": "1500",
+        "description": "<Ships/Merchant>The mainstay of the Exploratory Services fleet just a few years ago, these steady craft are now a familiar part of the private enterprise. The tarsus has been discontinued.  We list it here because of its popularity and general availability in the used markets."
+    },
+    {
+        "file": "tarsus.begin",
+        "categoryname": "starships/Used",
+        "price": "18000",
+        "mass": "250",
+        "volume": "1500",
+        "description": "<Ships/Merchant>The mainstay of the Exploratory Services fleet just a few years ago, these steady craft are now a familiar part of the private enterprise. The tarsus has been discontinued.  We list it here because of its popularity and general availability in the used markets."
+    },
+    {
+        "file": "galaxy.blank",
+        "categoryname": "starships/Merchant/Medium",
+        "price": "150000",
+        "mass": "325",
+        "volume": "7500",
+        "description": "<Ships/Merchant>A versatile merchant's vessel, the Galaxy is perfect for those with an entrepreneurial spirit.  She is by no means a military vessel, but a Galaxy can usually protect herself and the large amount of cargo she's able to carry."
+    },
+    {
+        "file": "centurion.blank",
+        "categoryname": "starships/Hunter/Medium",
+        "price": "200000",
+        "mass": "40",
+        "volume": "1000",
+        "description": "<Ships/Hunter>This is the workhorse of the mercenary community. The centurion is a heavy fighter with the ability to do almost any gun-for-hire work. The limited cargo hold can contain more than an overnight bag, but not by much.  This is a ship for those pilots who love to fly, but it won't make you a living on the trade circuit."
+    },
+    {
+        "file": "orion.blank",
+        "categoryname": "starships/Hunter/Heavy",
+        "price": "125000",
+        "mass": "40",
+        "volume": "1000",
+        "description": "<Ships/Hunter>The orion is perhaps the safest of all vehicles.  It can carry the most armor and shields of all ships in the Gemini sector (at the expense of its maneuverability). This is a sturdy ship, designed to last."
+    },
+    {
+        "file": "kukhri.blank",
+        "categoryname": "starships/Militia/Medium",
+        "price": "100000",
+        "mass": "140",
+        "volume": "1500",
+        "description": "<Ships/Report_Bug>The Kukhri was the product of a joint Confed & Merchant guild effort to update the Gladius and strengthen militia forces.  Featuring better gun placement, higher speed and additional missiles this variant can hold its own even against the most advanced Kilrathi fighters."
+    },
+    {
+        "file": "grikath.blank",
+        "categoryname": "starships/Hunter/Heavy",
+        "price": "2500000",
+        "mass": "27",
+        "volume": "2700",
+        "description": "<Ships/Report_Bug>The Kilrathi Grikath is no longer the premier bomber of the Empire but is still a threat with it's heavy array of neutron guys and proton torpedos"
+    },
+    {
+        "file": "devship",
+        "categoryname": "starships/Merchant/Light",
+        "price": "1",
+        "mass": "20",
+        "volume": "1000",
+        "description": "<Ships/Report_Bug>Developer ship - not for gameplay, for testing only."
+    },
+    {
+        "file": "sabre.blank",
+        "categoryname": "starships/Hunter/Heavy",
+        "price": "375000",
+        "mass": "22",
+        "volume": "2500",
+        "description": "<Ships/Report_Bug>Sabre fighter-bombers are an excellently engineered compromise between the need to carry torpedoes and a rear turret and the maneuverability necessary to survive dogfights. Made possible by advancement in torpedo aiming assist systems. the Sabre is arguably a superior choice to the Broadsword in most strike missions."
+    }
+]

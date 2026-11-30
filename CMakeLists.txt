@@ -121,13 +121,15 @@ INSTALL(FILES
     find_vs_config.py
     LICENSE
     Manual.pdf
+    master_asteroid_list.json
+    master_component_list.json
     master_part_list.csv
     master_part_list.json
+    master_ship_list.json
     New_Game
     newsRelease.txt
     priv.icns
     pu.ico
-    readme.txt
     README.md
     setup.base.xml
     setup.config
