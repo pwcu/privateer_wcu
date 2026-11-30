@@ -11,7 +11,7 @@ this file should be corrected.
 
 The **game assets, Python runtime, and campaign data** for **Privateer: Wing Commander Universe** (`pwcu`).
 It contains star systems, missions, ships, cockpits, base interfaces, audio, and trade manifests designed
-to run against the Vega Strike core engine (Asset API Version 2 / Engine 0.9.x series).
+to run against the Vega Strike core engine (Asset API Version 2 / Engine 0.10.x series).
 
 Engine source code lives in the separate
 [`vegastrike/Vega-Strike-Engine-Source`](https://github.com/vegastrike/Vega-Strike-Engine-Source)
@@ -19,8 +19,8 @@ repository. A change that spans both needs two pull requests, one per repository
 
 Branches:
 
-- `master` — development head for PWCU targeting current Vega Strike engine releases (0.9.x).
-- `0.8.x`, `0.7.x`, `0.6.x`, `0.5.x` — maintenance release lines matching historical engine releases.
+- `master` — development head for PWCU targeting current Vega Strike engine releases (0.10.x).
+- `0.9.x`, `0.8.x`, `0.7.x`, `0.6.x`, `0.5.x` — maintenance release lines matching historical engine releases.
   Do not target older maintenance branches unless explicitly asked to backport a fix.
 - Follow conventional feature branch naming for active pull requests (e.g. `feat/*`, `fix/*`, `chore/*`).
 
