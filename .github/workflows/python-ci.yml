@@ -34,4 +34,4 @@ jobs:
           echo "Running data conversion pipeline..."
           ./script/convert_data.py
           echo "Verifying no unstaged diffs in generated JSON manifests..."
-          git diff --exit-code units/units.json weapons.json master_part_list.json
+          git diff --exit-code units/units.json weapons.json master_part_list.json master_ship_list.json master_component_list.json master_asteroid_list.json

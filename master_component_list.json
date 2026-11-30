@@ -1,0 +1,713 @@
+[
+    {
+        "file": "cloaking_device",
+        "categoryname": "upgrades/Deprecated",
+        "price": "259000",
+        "mass": "8.9",
+        "volume": "1",
+        "description": "@upgrades/shield_regenerator.png@<u/Miscellaneous>This device uses gravity manipulation technology. A powerful gravitational lens bends the radiation emitted by active sensors around the ship. This renders the vehicle completely invisible to both active and passive sensor",
+        "upgrade": true
+    },
+    {
+        "file": "shield_4_Level1",
+        "categoryname": "upgrades/Shield_Systems/Light",
+        "price": "10000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/shields.png@<u/Shield_systems>A combination of magnetic and gravitic protective shields. 4 emitter model.",
+        "upgrade": true
+    },
+    {
+        "file": "shield_4_Level2",
+        "categoryname": "upgrades/Shield_Systems/Light",
+        "price": "30000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/shields.png@<u/Shield_systems>A combination of magnetic and gravitic protective shields. 4 emitter model.",
+        "upgrade": true
+    },
+    {
+        "file": "shield_4_Level3",
+        "categoryname": "upgrades/Shield_Systems/Medium",
+        "price": "50000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/shields.png@<u/Shield_systems>A combination of magnetic and gravitic protective shields. 4 emitter model.",
+        "upgrade": true
+    },
+    {
+        "file": "shield_4_Level4",
+        "categoryname": "upgrades/Shield_Systems/Medium",
+        "price": "100000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/shields.png@<u/Shield_systems>A combination of magnetic and gravitic protective shields. 4 emitter model.",
+        "upgrade": true
+    },
+    {
+        "file": "shield_4_Level5",
+        "categoryname": "upgrades/Shield_Systems/Heavy",
+        "price": "150000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/shields.png@<u/Shields>A combination of magnetic and gravitic protective shields. 4 emitter model.",
+        "upgrade": true
+    },
+    {
+        "file": "reactor_level_0",
+        "categoryname": "upgrades/Reactors/Light",
+        "price": "4000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/engine1.png@<u/Reactors>Standard light reactor (level 0).",
+        "upgrade": true
+    },
+    {
+        "file": "reactor_level_1",
+        "categoryname": "upgrades/Reactors/Light",
+        "price": "10000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/engine1.png@<u/Reactors>Standard light reactor (level 1).",
+        "upgrade": true
+    },
+    {
+        "file": "reactor_level_2",
+        "categoryname": "upgrades/Reactors/Light",
+        "price": "30000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/engine2.png@<u/Reactors>Standard light reactor (level 2).",
+        "upgrade": true
+    },
+    {
+        "file": "reactor_level_3",
+        "categoryname": "upgrades/Reactors/Medium",
+        "price": "60000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/engine3.png@<u/Reactors>Standard medium reactor (level 3).",
+        "upgrade": true
+    },
+    {
+        "file": "reactor_level_4",
+        "categoryname": "upgrades/Reactors/Medium",
+        "price": "100000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/engine3.png@<u/Reactors>Standard medium reactor (level 4).",
+        "upgrade": true
+    },
+    {
+        "file": "reactor_level_5",
+        "categoryname": "upgrades/Reactors/Heavy",
+        "price": "150000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/engine5.png@<u/Reactors>Standard heavy reactor (level 5).",
+        "upgrade": true
+    },
+    {
+        "file": "mult_turn_jet_enhancer",
+        "categoryname": "upgrades/Engines/Engine_Enhancements_Medium",
+        "price": "40000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/thrustenhancer.png@<u/Engines>The addition of more vectored thrusting units in the extremes of the ship enhances turning.",
+        "upgrade": true
+    },
+    {
+        "file": "mult_thrust_enhancer",
+        "categoryname": "upgrades/Engines/Engine_Enhancements_Medium",
+        "price": "60000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/thrustenhancer.png@<u/Engines>Playing out the tolerances on the inertial compensator allows for improved acceleration.",
+        "upgrade": true
+    },
+    {
+        "file": "add_cargo_volume",
+        "categoryname": "upgrades/Miscellaneous",
+        "price": "10000",
+        "mass": "40",
+        "volume": "1",
+        "description": "@upgrades/cargo_expansion.png@<u/Miscellaneous>Volume: varies by ship. Not every ship can support an internal cargo expansion, and they interfere with the inertial compensators, but these tend to pay for themselves quickly with the additional profits gained from all that extra cargo.",
+        "upgrade": true
+    },
+    {
+        "file": "afterburner",
+        "categoryname": "upgrades/Engines/Engine_Enhancements_Medium",
+        "price": "9000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/afterburner.png@<u/Engines>Afterburners more than double your speed and can mean the difference between life and death in asteroid fields and combat. As they are relatively inexpensive, I highly recommend buying afterburners, especially if you are flying older ships.",
+        "upgrade": true
+    },
+    {
+        "file": "tractor_beam",
+        "categoryname": "upgrades/Weapons/Beam_Arrays_Light",
+        "price": "7500",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/tractor.png@<u/Miscellaneous>A tractor beam is the key to efficient salvage. Cargo is usually found after a battle, waiting for collection. Items collected are automatically added to your manifest.",
+        "upgrade": true
+    },
+    {
+        "file": "laser",
+        "categoryname": "upgrades/Weapons/Mounted_Guns_Light",
+        "price": "1000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/laser.png@<u/Guns>Though not a laser by any stretch of the imagination, due to its resemblance to the so called 'lasers' of classic games and movies of the previous millenniums, the misnomer has stuck stronger than space rated epoxy. Cheap and utterly dependable.",
+        "upgrade": true
+    },
+    {
+        "file": "steltek_gun",
+        "categoryname": "upgrades/Weapons/Alien",
+        "price": "0",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/fusion.png@<u/Guns>Weapon of unknown alien origin.",
+        "upgrade": true
+    },
+    {
+        "file": "steltek_gun_boosted",
+        "categoryname": "upgrades/Weapons/Alien",
+        "price": "0",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/fusion.png@<u/Guns>Weapon of unknown alien origin, emitting intense radiations.",
+        "upgrade": true
+    },
+    {
+        "file": "steltek_gun_mass",
+        "categoryname": "upgrades/Weapons/Alien",
+        "price": "0",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/fusion.png@<u/Guns>Cluster of weapons of unknown alien origin.",
+        "upgrade": true
+    },
+    {
+        "file": "meson_blaster",
+        "categoryname": "upgrades/Weapons/Mounted_Guns_Light",
+        "price": "2500",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/meson.png@<u/Guns>The meson blaster fires pulses of highly unstable quark-antiquark pairs. These extremely reactive conglomerations are destroyed upon impact, scattering the resulting individual particles to interact with the target at a sub-atomic level.",
+        "upgrade": true
+    },
+    {
+        "file": "mass_driver",
+        "categoryname": "upgrades/Weapons/Mounted_Guns_Light",
+        "price": "1500",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/massdriver.png@<u/Guns>Long before the dawn of modern man, it was known to various hominids that hurling a blunt object was a reasonable way to deliver damage from a distance. This is basically what the mass driver does, only with even less interesting projectiles.",
+        "upgrade": true
+    },
+    {
+        "file": "neutron_gun",
+        "categoryname": "upgrades/Weapons/Mounted_Guns_Medium",
+        "price": "5000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/neutron.png@<u/Guns>Neutron Gun: Bombard any atom with enough neutrons and you'll get a heavy, radioactive isotope that tends to spontaneously decay. Bombard a bunch of atoms with a bunch of neutrons and it will only be a question of time before you you can force entire ships and stations to spontaneously decay.",
+        "upgrade": true
+    },
+    {
+        "file": "particle_cannon",
+        "categoryname": "upgrades/Weapons/Mounted_Guns_Medium",
+        "price": "10000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/particle.png@<u/Guns>The particle cannon fires bundles of hyper-accelerated particles at targets. This works better than it sounds, though not by much.",
+        "upgrade": true
+    },
+    {
+        "file": "ion",
+        "categoryname": "upgrades/Weapons/Mounted_Guns_Heavy",
+        "price": "40000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/ion.png@<u/Guns>Anyone familiar with the laborious reaction equations of introductory chemistry should be able to appreciate the ion pulse cannon: it fires salvos of highly charged anions that strip molecules from the hull of their target, turning chunks of it into clouds of bonded, inert particles. Keep shooting and soon the whole target turns into clouds of space dust.",
+        "upgrade": true
+    },
+    {
+        "file": "plasma_gun",
+        "categoryname": "upgrades/Weapons/Mounted_Guns_Heavy",
+        "price": "80000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/plasma.png@<u/Guns>Plasma guns use induced magnetic containment to fire globs of superheated plasma at enemies. No screwing around with exotic sub-atomic particles here: these weapons just burn and abrade their way through anything in your crosshair.",
+        "upgrade": true
+    },
+    {
+        "file": "tachyon_cannon",
+        "categoryname": "upgrades/Weapons/Mounted_Guns_Confed_Milspec",
+        "price": "20000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/tachyon.png@<u/Guns>Tachyons have interesting properties, like negative mass, increasing energy at decreasing velocities, and a mathematically imaginary relationship to the passage of time. We shouldn't have to tell you that anything this weird doesn't react too well with the hull of spaceships.",
+        "upgrade": true
+    },
+    {
+        "file": "tractor_capability",
+        "categoryname": "upgrades/Weapons/Mount_Enhancements",
+        "price": "50000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/tractor.png@<u/Miscellaneous>On ships where space is at a premium, there might not be a dedicated tractor mount available. Fortunately, this upgrade can alter any hardpoint so it is compatible with a tractor array.",
+        "upgrade": true
+    },
+    {
+        "file": "autotracking",
+        "categoryname": "upgrades/Weapons/Mount_Enhancements",
+        "price": "100000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/gun_cooler.png@<u/Miscellaneous>While all mounted weapons support auto-tracking capabilities, these are not usually available through civilian mounts. A fully-powered military auto-tracker like this greatly enhances weapon accuracy.",
+        "upgrade": true
+    },
+    {
+        "file": "plasteel",
+        "categoryname": "upgrades/Armor",
+        "price": "1000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/plasteel.png@<u/Armor>Protective equivalent: 10cm durasteel. Plasteel is the least expensive armor and protects one from the equivalent of four direct laser hits.",
+        "upgrade": true
+    },
+    {
+        "file": "tungsten",
+        "categoryname": "upgrades/Armor",
+        "price": "1500",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/tungsten.png@<u/Armor>Protective equivalent: 20 cm durasteel. Tungsten armor may cost a little more but can stop up to two torpedoes. Couriers in Potter Quadrant working for bureaucrats probably don't need this level of protection. On the other hand, those of a more dangerous occupation might appreciate the precious extra few seconds this might buy.",
+        "upgrade": true
+    },
+    {
+        "file": "basic_armor",
+        "categoryname": "upgrades/Armor_Modification",
+        "price": "500",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "<u/Armor>A basic armor fitted to all ships.",
+        "upgrade": true
+    },
+    {
+        "file": "plasteel_hull",
+        "categoryname": "upgrades/Hull",
+        "price": "2000",
+        "mass": "10",
+        "volume": "0",
+        "description": "@upgrades/plasteel.png@<u/Hull>Plasteel is is a cheap and cost-effective solution for hull.",
+        "upgrade": true
+    },
+    {
+        "file": "tungsten_hull",
+        "categoryname": "upgrades/Hull",
+        "price": "3000",
+        "mass": "10",
+        "volume": "0",
+        "description": "@upgrades/tungsten.png@<u/Hull>Dense, and with a high melting temperature, tungsten based hull is crude, but not ineffective.",
+        "upgrade": true
+    },
+    {
+        "file": "add_ablative_hull_coating",
+        "categoryname": "upgrades/Hull_Upgrades",
+        "price": "12000",
+        "mass": "10",
+        "volume": "0",
+        "description": "@upgrades/isometal.png@<u/Hull>Specifically designed to disperse and dissipate heat, this special hull coating will reduce the damage done by energy based weapons or explosions. Also helps staying cool during atmospheric reentry.",
+        "upgrade": true
+    },
+    {
+        "file": "add_sublimative_hull_coating",
+        "categoryname": "upgrades/Hull_Upgrades",
+        "price": "15000",
+        "mass": "15",
+        "volume": "1",
+        "description": "@upgrades/isometal.png@<u/Hull>Through the alignment of microscopic crystals inside the hull, it becomes possible to amplify and direct focused electromagnetic waves towards incoming matter in order to convert its kinetic energy into heat. This forces the incoming matter to sublimate while slowing down, allowing the ship to scoop up the resulting decelerated and therefore harmless gas.",
+        "upgrade": true
+    },
+    {
+        "file": "ecm_package_1",
+        "categoryname": "upgrades/ECM_Systems",
+        "price": "5000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/ecm1.png@<u/ECM_Systems>Electronic CounterMeasures or ECM refers to a broad spectrum of techniques designed to defeat or spoof enemy sensors and communications. The basic version detects hostile objects and launches decoys to try and confuse it.",
+        "upgrade": true
+    },
+    {
+        "file": "ecm_package_2",
+        "categoryname": "upgrades/ECM_Systems",
+        "price": "15000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/ecm2.png@<u/ECM_Systems>Electronic CounterMeasures or ECM refers to a broad spectrum of techniques designed to defeat or spoof enemy sensors and communications. This more advanced version adds specially tailored electromagnetic signals and pulses that aim to confuse sensors and disrupt guiding circuits.",
+        "upgrade": true
+    },
+    {
+        "file": "ecm_package_3",
+        "categoryname": "upgrades/ECM_Systems",
+        "price": "30000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/ecm3.png@<u/ECM_Systems>Electronic CounterMeasures or ECM refers to a broad spectrum of techniques designed to defeat or spoof enemy sensors and communications. This very advanced version adds optical trickery, heat masking and projecting fake engine signatures away from the ship.",
+        "upgrade": true
+    },
+    {
+        "file": "repair_system",
+        "categoryname": "upgrades/Repair_Systems",
+        "price": "10000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/repair_droid.png@<u/Repair_Systems>A distributed network of local damage control units, a repair system can isolate failing modules, minimize continuing damage and restore some failing functionality.",
+        "upgrade": true
+    },
+    {
+        "file": "repair_system_advanced",
+        "categoryname": "upgrades/Repair_Systems",
+        "price": "20000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/advanced_repair_droid.png@<u/Repair_Systems>By increasing the redundancy of the repair system, more of the local nodes are more likely to survive damage to their area, and thus be of use in repairing it.",
+        "upgrade": true
+    },
+    {
+        "file": "repair_droid",
+        "categoryname": "upgrades/Repair_Systems/Advanced",
+        "price": "30000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/repair_droid.png@<u/Repair_Systems>A collaborating network of subunits that can do in-flight repairs.",
+        "upgrade": true
+    },
+    {
+        "file": "repair_droid_advanced",
+        "categoryname": "upgrades/Repair_Systems/Advanced",
+        "price": "90000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/advanced_repair_droid.png@<u/Repair_Systems>Sturdy enough to do repairs during combat. Smart enough to remember not to wash the main computer.",
+        "upgrade": true
+    },
+    {
+        "file": "repair_ai",
+        "categoryname": "upgrades/Repair_Systems/Research",
+        "price": "200000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/advanced_repair_droid.png@<u/Repair_Systems>Sometimes, prioritizing what gets repaired is as important as getting things repaired.",
+        "upgrade": true
+    },
+    {
+        "file": "repair_ai_advanced",
+        "categoryname": "upgrades/Repair_Systems/Research",
+        "price": "300000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/advanced_repair_droid.png@<u/Repair_Systems>Similar to the normal repair ai, but with code optimizations and a better warranty.",
+        "upgrade": true
+    },
+    {
+        "file": "iris_mk1",
+        "categoryname": "upgrades/Radar/Basic",
+        "price": "10000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/irismk1.png@<u/Radar>Iris Systems has cornered the budget sensor market in Gemini, and their bottom-price sensors have a reputation for starting the careers of young pilots. Unfortunately, their sensors' lack of a working friend-or-foe ID system is a liability.",
+        "upgrade": true
+    },
+    {
+        "file": "iris_mk2",
+        "categoryname": "upgrades/Radar/Intermediate",
+        "price": "30000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/irismk2.png@<u/Radar>Iris Systems has cornered the budget sensor market in Gemini, and their bottom-price sensors have a reputation for starting the careers of young pilots. Unfortunately, their sensors' lack of a working friend-or-foe ID system is a liability. This intermediate model offers a longer tracking range.",
+        "upgrade": true
+    },
+    {
+        "file": "iris_mk3",
+        "categoryname": "upgrades/Radar/Advanced",
+        "price": "60000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/irismk3.png@<u/Radar>Iris Systems has cornered the budget sensor market in Gemini, and their bottom-price sensors have a reputation for starting the careers of young pilots. Unfortunately, their sensors' lack of a working friend-or-foe ID system is a liability. This advanced model offers an even longer tracking range and supports Intelligent Target Tracking System.",
+        "upgrade": true
+    },
+    {
+        "file": "hunter_aw_6",
+        "categoryname": "upgrades/Radar/Basic",
+        "price": "30000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/hunteraw6.png@<u/Radar>Hunter AW makes all sorts of bounty hunter equipment, and every last unit is a no-frills masterpiece of function. Hunter's sensors tell bounty hunters exactly what they need to know: who needs killing and who's just collateral damage.",
+        "upgrade": true
+    },
+    {
+        "file": "hunter_aw_6i",
+        "categoryname": "upgrades/Radar/Intermediate",
+        "price": "50000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/hunteraw6i.png@<u/Radar>Hunter AW makes all sorts of bounty hunter equipment, and every last unit is a no-frills masterpiece of function. Hunter's sensors tell bounty hunters exactly what they need to know: who needs killing and who's just collateral damage. This intermediate model offers a longer tracking range.",
+        "upgrade": true
+    },
+    {
+        "file": "hunter_aw_infinity",
+        "categoryname": "upgrades/Radar/Advanced",
+        "price": "80000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/hunterawinfinity.png@<u/Radar>Hunter AW makes all sorts of bounty hunter equipment, and every last unit is a no-frills masterpiece of function. Hunter's sensors tell bounty hunters exactly what they need to know: who needs killing and who's just collateral damage. This advanced model offers an even longer tracking range and supports Intelligent Target Tracking System.",
+        "upgrade": true
+    },
+    {
+        "file": "B_and_S_Tripwire",
+        "categoryname": "upgrades/Radar/Basic",
+        "price": "40000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/bandstripwire.png@<u/Radar>B&S has an excellent reputation as a refurbisher of obsolete military sensor equipment, and while it may be somewhat odious that the best sensors in Gemini are scrounged from rusting Confederation war relics, they are still the best models publicly available, featuring complete friend-or-foe recognition.",
+        "upgrade": true
+    },
+    {
+        "file": "B_and_S_EYE",
+        "categoryname": "upgrades/Radar/Intermediate",
+        "price": "70000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/bandseye.png@<u/Radar>B&S has an excellent reputation as a refurbisher of obsolete military sensor equipment, and while it may be somewhat odious that the best sensors in Gemini are scrounged from rusting Confederation war relics, they are still the best models publicly available, featuring complete friend-or-foe recognition. This intermediate model offers a longer tracking range.",
+        "upgrade": true
+    },
+    {
+        "file": "B_and_S_Omni",
+        "categoryname": "upgrades/Radar/Advanced",
+        "price": "100000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/bandsomni.png@<u/Radar>B&S has an excellent reputation as a refurbisher of obsolete military sensor equipment, and while it may be somewhat odious that the best sensors in Gemini are scrounged from rusting Confederation war relics, they are still the best models publicly available, featuring complete friend-or-foe recognition. This advanced model offers an even longer tracking range and supports Intelligent Target Tracking System.",
+        "upgrade": true
+    },
+    {
+        "file": "jump_drive",
+        "categoryname": "upgrades/Miscellaneous",
+        "price": "10000",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/jumpdrive.png@<u/Miscellaneous>This is undoubtedly one of your most important and expensive purchases. Unfortunately one manufacturer essentially has a monopoly on jump drives (A common problem with many frontier products).  The jump drive is your ticket to interstellar space.",
+        "upgrade": true
+    },
+    {
+        "file": "dumbfire_ammo",
+        "categoryname": "upgrades/Ammunition",
+        "price": "20",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/dumbfire.png@<u/Munitions>Cheap and easily mass-produced, dumbfire missiles offer the most bang for your buck. They are a common sight in the backwaters, where natural talent and eye-hand coordination makes up for the scarcity of missile guidance components.",
+        "upgrade": true
+    },
+    {
+        "file": "proton_torpedo_ammo",
+        "categoryname": "upgrades/Ammunition",
+        "price": "15",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/proton_torpedo.png@<u/Munitions>Gemini's proton torpedoes have about as much in common with confederation-issue ship killers as a Clydesdale has with a Kamekh. These are potent, unidirectional bombs: no time-consuming target lock required.",
+        "upgrade": true
+    },
+    {
+        "file": "heatseeker_ammo",
+        "categoryname": "upgrades/Ammunition",
+        "price": "35",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/heat_seeker.png@<u/Munitions>Heat seekers have a simple tracking mechanism. Insofar as it makes for quick missile locks and leaves more space for payload, this is good, but the same crude design makes the HS missile easy to divert.",
+        "upgrade": true
+    },
+    {
+        "file": "image_recognition_ammo",
+        "categoryname": "upgrades/Ammunition",
+        "price": "75",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/image_recognition.png@<u/Munitions>IR missiles are very effective, but they lock onto their targets by structural design, and for this reason you must take care when targeting ships employed by many factions.",
+        "upgrade": true
+    },
+    {
+        "file": "friend_or_foe_ammo",
+        "categoryname": "upgrades/Ammunition",
+        "price": "100",
+        "mass": "0.01",
+        "volume": "1",
+        "description": "@upgrades/friend_or_foe.png@<u/Munitions>As long as your targeting ID system is working properly, the friend or foe missile is a deadly weapon. Though pilots early in their exploits may balk at the prices, veteran dogfighters will attest to the value of these highly effective fire-and-forget type missiles.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_laser",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "19500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_medium.png@<u/Turrets>Equipped with two lasers and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_missile",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "19500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_medium.png@<u/Turrets>Equipped with two missile launchers.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_massdriver",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "20500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_medium.png@<u/Turrets>Equipped with two mass drivers and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_meson",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "22500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_medium.png@<u/Turrets>Equipped with two meson blasters and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_neutron",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "27500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_medium.png@<u/Turrets>Equipped with two neutron guns and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_particle",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "37500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_medium.png@<u/Turrets>Equipped with two particle cannons and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_ion",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "97500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_medium.png@<u/Turrets>Equipped with two ion pulse cannons and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_plasma",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "177500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_medium.png@<u/Turrets>Equipped with two plasma guns and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_tachyon",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "57500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_medium.png@<u/Turrets>Equipped with two tachyon cannons and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_rear_laser",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "19500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_rear.png@<u/Turrets>Equipped with two lasers and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair. Perfect for the back of your ship.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_rear_massdriver",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "20500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_rear.png@<u/Turrets>Equipped with two mass drivers and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair. Perfect for the back of your ship.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_rear_meson",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "22500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_rear.png@<u/Turrets>Equipped with two meson guns and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair. Perfect for the back of your ship.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_rear_neutron",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "27500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_rear.png@<u/Turrets>Equipped with two neutron guns and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair. Perfect for the back of your ship.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_rear_particle",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "37500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_rear.png@<u/Turrets>Equipped with two particle cannons and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair. Perfect for the back of your ship.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_rear_ion",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "57500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_rear.png@<u/Turrets>Equipped with two ion pulse cannons and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair. Perfect for the back of your ship.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_rear_plasma",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "177500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_rear.png@<u/Turrets>Equipped with two plasma cannons and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair. Perfect for the back of your ship.",
+        "upgrade": true
+    },
+    {
+        "file": "medium_turret_rear_tachyon",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "57500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_rear.png@<u/Turrets>Equipped with two tachyon cannons and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair. Perfect for the back of your ship.",
+        "upgrade": true
+    },
+    {
+        "file": "small_turret_neutron",
+        "categoryname": "upgrades/Weapons/Turrets",
+        "price": "27500",
+        "mass": "0.1",
+        "volume": "1",
+        "description": "@upgrades/turret_medium.png@<u/Turrets>Equipped with two neutron guns and a tractor beam.  It turns, it shoots, it slices. No, it does not dice, but it does come with a free fuzzy pair.",
+        "upgrade": true
+    }
+]

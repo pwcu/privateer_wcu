@@ -86,7 +86,7 @@ Whenever you modify the source data files, run the conversion scripts to regener
 
 - `units/parser.py`: Converts `units/units.csv` &rarr; `units/units.json` (473 units, 117-column schema).
 - `script/convert_weapons.py`: Converts `weapon_list.xml` &rarr; `weapons.json`.
-- `script/convert_parts.py`: Converts `master_part_list.csv` &rarr; `master_part_list.json`.
+- `script/convert_parts.py`: Converts `master_part_list.csv` &rarr; `master_part_list.json`, `master_ship_list.json`, `master_component_list.json`, `master_asteroid_list.json`.
 
 Always commit both the source file (`.csv`/`.xml`) and the generated `.json` file together.
 

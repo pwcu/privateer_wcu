@@ -1,0 +1,82 @@
+[
+    {
+        "file": "small_asteroid0",
+        "categoryname": "Fragments",
+        "price": "760",
+        "mass": "100",
+        "volume": "10",
+        "description": "@cargo/gems.png@<Ores>A chunk of asteroid. Can be mined for ore if further shot upon."
+    },
+    {
+        "file": "small_asteroid1",
+        "categoryname": "Fragments",
+        "price": "760",
+        "mass": "100",
+        "volume": "10",
+        "description": "@cargo/gems.png@<Ores>A chunk of asteroid. Can be mined for ore if further shot upon."
+    },
+    {
+        "file": "small_asteroid2",
+        "categoryname": "Fragments",
+        "price": "760",
+        "mass": "100",
+        "volume": "10",
+        "description": "@cargo/gems.png@<Ores>A chunk of asteroid. Can be mined for ore if further shot upon."
+    },
+    {
+        "file": "small_asteroid3",
+        "categoryname": "Fragments",
+        "price": "760",
+        "mass": "100",
+        "volume": "10",
+        "description": "@cargo/gems.png@<Ores>A chunk of asteroid. Can be mined for ore if further shot upon."
+    },
+    {
+        "file": "small_asteroid4",
+        "categoryname": "Fragments",
+        "price": "760",
+        "mass": "100",
+        "volume": "10",
+        "description": "@cargo/gems.png@<Ores>A chunk of asteroid. Can be mined for ore if further shot upon."
+    },
+    {
+        "file": "small_asteroid5",
+        "categoryname": "Fragments",
+        "price": "760",
+        "mass": "100",
+        "volume": "10",
+        "description": "@cargo/gems.png@<Ores>A chunk of asteroid. Can be mined for ore if further shot upon."
+    },
+    {
+        "file": "small_asteroid6",
+        "categoryname": "Fragments",
+        "price": "760",
+        "mass": "100",
+        "volume": "10",
+        "description": "@cargo/gems.png@<Ores>A chunk of asteroid. Can be mined for ore if further shot upon."
+    },
+    {
+        "file": "small_asteroid7",
+        "categoryname": "Fragments",
+        "price": "760",
+        "mass": "100",
+        "volume": "10",
+        "description": "@cargo/gems.png@<Ores>A chunk of asteroid. Can be mined for ore if further shot upon."
+    },
+    {
+        "file": "iron_ore",
+        "categoryname": "Fragments",
+        "price": "152",
+        "mass": "0.05",
+        "volume": "2",
+        "description": "@cargo/iron.png@<Ores>Iron has been vital in the histories of all of the spacefaring races. The prime variance is the ratio of cast iron cookware to iron and steel killingware."
+    },
+    {
+        "file": "tungsten_ore",
+        "categoryname": "Fragments",
+        "price": "312",
+        "mass": "0.05",
+        "volume": "2",
+        "description": "@cargo/tungsten.png@<Ores>Due to its exceptional melting temperature and continued tensile strength at high temperatures, tungsten is a vital part of the spacefaring industry."
+    }
+]
