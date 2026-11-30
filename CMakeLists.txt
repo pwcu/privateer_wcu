@@ -114,9 +114,13 @@ INSTALL(DIRECTORY units/ DESTINATION ${CMAKE_INSTALL_DATADIR}/pwcu/units)
 INSTALL(DIRECTORY universe/ DESTINATION ${CMAKE_INSTALL_DATADIR}/pwcu/universe)
 
 INSTALL(FILES
+    bindings.json
     changelog.txt
+    config.json
+    controls.json
     credits.txt
     default_values_vegastrike_config.xml
+    engine.json
     factions.xml
     find_vs_config.py
     LICENSE
@@ -135,6 +139,7 @@ INSTALL(FILES
     setup.config
     setup.music.xml
     setup.patch.xml
+    theme.json
     ToDo.txt
     vega.ico
     vegastrike.config
