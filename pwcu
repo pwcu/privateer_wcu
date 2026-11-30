@@ -1,0 +1,61 @@
+#!/bin/bash
+##
+# ====================================
+# @file   : pwcu
+# @brief  : Launcher script for Privateer: Wing Commander Universe
+# ====================================
+#
+# Copyright (C) 2013-2026 Rune Morling, Stephen G. Tuggy,
+# Benjamen R. Meyer, and other PWCU contributors.
+#
+# This file is part of Privateer: Wing Commander Universe ("PWCU").
+#
+# PWCU is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# PWCU is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with PWCU.  If not, see <https://www.gnu.org/licenses/>.
+#
+
+set -e
+
+PWCU_LOCAL_SHARE_DIR="/usr/local/share/pwcu"
+PWCU_SHARE_DIR="/usr/share/pwcu"
+
+DATA_DIR=""
+if [ -n "${PWCU_DATA_DIR}" ] && [ -d "${PWCU_DATA_DIR}" ]; then
+    DATA_DIR="${PWCU_DATA_DIR}"
+elif [ -d "./sectors" ] && [ -f "./Version.txt" ]; then
+    DATA_DIR="$(pwd)"
+elif [ -d "${PWCU_LOCAL_SHARE_DIR}" ]; then
+    DATA_DIR="${PWCU_LOCAL_SHARE_DIR}"
+elif [ -d "${PWCU_SHARE_DIR}" ]; then
+    DATA_DIR="${PWCU_SHARE_DIR}"
+else
+    echo "Error: Unable to locate Privateer: Wing Commander Universe game asset directory."
+    echo "Please install game assets or set the PWCU_DATA_DIR environment variable."
+    exit 1
+fi
+
+ENGINE_BIN="vegastrike-engine"
+if [ -n "${PWCU_ENGINE_BIN}" ] && [ -x "${PWCU_ENGINE_BIN}" ]; then
+    ENGINE_BIN="${PWCU_ENGINE_BIN}"
+elif [ -n "${PWCU_ENGINE_PATH}" ] && [ -x "${PWCU_ENGINE_PATH}/vegastrike-engine" ]; then
+    ENGINE_BIN="${PWCU_ENGINE_PATH}/vegastrike-engine"
+elif command -v vegastrike-engine >/dev/null 2>&1; then
+    ENGINE_BIN="vegastrike-engine"
+elif [ -x "/usr/local/bin/vegastrike-engine" ]; then
+    ENGINE_BIN="/usr/local/bin/vegastrike-engine"
+elif [ -x "/usr/bin/vegastrike-engine" ]; then
+    ENGINE_BIN="/usr/bin/vegastrike-engine"
+fi
+
+echo "Starting Privateer: Wing Commander Universe from: ${DATA_DIR}"
+exec "${ENGINE_BIN}" -D "${DATA_DIR}" "$@"

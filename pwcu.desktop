@@ -1,0 +1,19 @@
+[Desktop Entry]
+Categories=Game;Simulation;
+Comment[en_US]=3D space combat and trading simulation in the Wing Commander Universe
+Comment=3D space combat and trading simulation in the Wing Commander Universe
+GenericName[en_US]=pwcu
+GenericName=pwcu
+Exec=pwcu
+Icon=pwcu
+Name[en_US]=Privateer: Wing Commander Universe
+Name=Privateer: Wing Commander Universe
+StartupNotify=true
+Terminal=false
+Type=Application
+Actions=Configure;
+
+[Desktop Action Configure]
+Name[en_US]=Configure Privateer
+Name=Configure Privateer
+Exec=pwcu --configure

@@ -132,6 +132,7 @@ INSTALL(FILES
     newsRelease.txt
     priv.icns
     pu.ico
+    pwcu.png
     README.md
     theme.json
     ToDo.txt
@@ -144,6 +145,15 @@ INSTALL(FILES
     weapons.json
     DESTINATION ${CMAKE_INSTALL_DATADIR}/pwcu
 )
+
+# Platform-specific desktop integration and launcher installation
+IF (CMAKE_SYSTEM_NAME STREQUAL Linux)
+    INSTALL(FILES pwcu.desktop DESTINATION share/applications)
+    INSTALL(FILES pwcu.png DESTINATION share/pixmaps)
+    INSTALL(FILES vegastrike.xpm DESTINATION share/pixmaps)
+    INSTALL(FILES vslogo.xpm DESTINATION share/pixmaps)
+    INSTALL(PROGRAMS pwcu DESTINATION ${CMAKE_INSTALL_BINDIR})
+ENDIF ()
 
 # CPack configuration
 SET(CPACK_VERBATIM_VARIABLES YES)
@@ -174,9 +184,11 @@ IF (CMAKE_SYSTEM_NAME STREQUAL Windows)
     SET(CPACK_NSIS_MODIFY_PATH OFF)
     SET(CPACK_NSIS_CREATE_ICONS_EXTRA
         "CreateShortCut '$SMPROGRAMS\\\\$STARTMENU_FOLDER\\\\Privateer Wing Commander Universe.lnk' 'C:\\\\Program Files\\\\VegaStrike-0.10\\\\bin\\\\vegastrike-engine.exe' -D\"$INSTDIR\\share\\pwcu\""
+        "CreateShortCut '$DESKTOP\\\\Privateer Wing Commander Universe.lnk' 'C:\\\\Program Files\\\\VegaStrike-0.10\\\\bin\\\\vegastrike-engine.exe' -D\"$INSTDIR\\share\\pwcu\""
     )
     SET(CPACK_NSIS_DELETE_ICONS_EXTRA
         "Delete '$SMPROGRAMS\\\\$START_MENU\\\\Privateer Wing Commander Universe.lnk'"
+        "Delete '$DESKTOP\\\\Privateer Wing Commander Universe.lnk'"
     )
 
     SET(CPACK_GENERATOR "NSIS64")
