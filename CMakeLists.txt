@@ -119,10 +119,8 @@ INSTALL(FILES
     config.json
     controls.json
     credits.txt
-    default_values_vegastrike_config.xml
     engine.json
     factions.xml
-    find_vs_config.py
     LICENSE
     Manual.pdf
     master_asteroid_list.json
@@ -134,23 +132,28 @@ INSTALL(FILES
     newsRelease.txt
     priv.icns
     pu.ico
+    pwcu.png
     README.md
-    setup.base.xml
-    setup.config
-    setup.music.xml
-    setup.patch.xml
     theme.json
     ToDo.txt
     vega.ico
     vegastrike.config
     vegastrike.xpm
-    vegastrike_techniques.config
     Version.txt
     vslogo.xpm
     weapon_list.xml
     weapons.json
     DESTINATION ${CMAKE_INSTALL_DATADIR}/pwcu
 )
+
+# Platform-specific desktop integration and launcher installation
+IF (CMAKE_SYSTEM_NAME STREQUAL Linux)
+    INSTALL(FILES pwcu.desktop DESTINATION share/applications)
+    INSTALL(FILES pwcu.png DESTINATION share/pixmaps)
+    INSTALL(FILES vegastrike.xpm DESTINATION share/pixmaps)
+    INSTALL(FILES vslogo.xpm DESTINATION share/pixmaps)
+    INSTALL(PROGRAMS pwcu DESTINATION ${CMAKE_INSTALL_BINDIR})
+ENDIF ()
 
 # CPack configuration
 SET(CPACK_VERBATIM_VARIABLES YES)
@@ -180,10 +183,12 @@ IF (CMAKE_SYSTEM_NAME STREQUAL Windows)
     SET(CPACK_NSIS_CONTACT "maintainers@vega-strike.org")
     SET(CPACK_NSIS_MODIFY_PATH OFF)
     SET(CPACK_NSIS_CREATE_ICONS_EXTRA
-        "CreateShortCut '$SMPROGRAMS\\\\$STARTMENU_FOLDER\\\\Privateer Wing Commander Universe.lnk' 'C:\\\\Program Files\\\\VegaStrike-0.9\\\\bin\\\\vegastrike-engine.exe' -D\"$INSTDIR\\share\\pwcu\""
+        "CreateShortCut '$SMPROGRAMS\\\\$STARTMENU_FOLDER\\\\Privateer Wing Commander Universe.lnk' 'C:\\\\Program Files\\\\VegaStrike-0.10\\\\bin\\\\vegastrike-engine.exe' -D\"$INSTDIR\\share\\pwcu\""
+        "CreateShortCut '$DESKTOP\\\\Privateer Wing Commander Universe.lnk' 'C:\\\\Program Files\\\\VegaStrike-0.10\\\\bin\\\\vegastrike-engine.exe' -D\"$INSTDIR\\share\\pwcu\""
     )
     SET(CPACK_NSIS_DELETE_ICONS_EXTRA
         "Delete '$SMPROGRAMS\\\\$START_MENU\\\\Privateer Wing Commander Universe.lnk'"
+        "Delete '$DESKTOP\\\\Privateer Wing Commander Universe.lnk'"
     )
 
     SET(CPACK_GENERATOR "NSIS64")
@@ -216,7 +221,7 @@ ELSEIF (CMAKE_SYSTEM_NAME STREQUAL Linux)
     #  "RPM"
     IF (VS_CAN_BUILD_RPM)
         MESSAGE(STATUS "Configuring RPM Packaging")
-        SET(CPACK_RPM_PACKAGE_LICENSE "GPLv2")
+        SET(CPACK_RPM_PACKAGE_LICENSE "GPLv3+")
         SET(CPACK_RPM_PACKAGE_URL "https://www.vega-strike.org")
         SET(CPACK_RPM_PACKAGE_NAME "pwcu")
         SET(CPACK_RPM_PACKAGE_REQUIRES "Vega-Strike")
