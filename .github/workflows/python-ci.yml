@@ -35,3 +35,8 @@ jobs:
           ./script/convert_data.py
           echo "Verifying no unstaged diffs in generated JSON manifests..."
           git diff --exit-code units/units.json weapons.json master_part_list.json master_ship_list.json master_component_list.json master_asteroid_list.json
+
+      - name: Validate JSON configuration files
+        run: |
+          echo "Validating JSON syntax across engine configuration files..."
+          python3 -c "import json; [json.load(open(f)) for f in ['config.json', 'engine.json', 'bindings.json', 'theme.json', 'controls.json']]"

@@ -37,3 +37,6 @@ Makefile
 # OS-generated files
 Thumbs.db
 .DS_Store
+
+# In-Game Configuration overlay runtime state
+imgui.ini

@@ -97,8 +97,10 @@ Always commit both the source file (`.csv`/`.xml`) and the generated `.json` fil
   remain the editable canonical sources.
 - **Python 3 compatibility is mandatory.** All scripts in `bases/`, `modules/`, and `tools/` run
   under Python 3 embedded in the engine. All files must compile cleanly with `python3 -W error -m py_compile`.
-- **In Engine 0.9.x, graphical settings use `vegastrike.config`.** The in-game settings overlay (`Alt+C`)
-  and `config.json` belong to engine 0.10.x+; 0.9.x still utilizes `vegastrike.config` and `vegasettings`.
+- **In Engine 0.10.x, settings use JSON configurations.** The in-game settings overlay (`Alt+C`)
+  reads and writes `config.json` and `bindings.json` (with presets defined in `engine.json`,
+  themes in `theme.json`, and UI layout in `controls.json`). The legacy `vegasettings` tool and
+  monolithic XML `vegastrike.config` are deprecated in 0.10.x.
 - **Trailing empty unit entries cause engine crashes.** `units/units.json` must strictly contain valid,
   keyed unit objects. `units/parser.py` automatically strips empty rows to prevent startup crashes.
 - **Authentic Wing Commander Lore.** Maintain authentic Privateer ship names (*Tarsus*, *Centurion*,
