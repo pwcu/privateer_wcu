@@ -150,8 +150,6 @@ INSTALL(FILES
 IF (CMAKE_SYSTEM_NAME STREQUAL Linux)
     INSTALL(FILES pwcu.desktop DESTINATION share/applications)
     INSTALL(FILES pwcu.png DESTINATION share/pixmaps)
-    INSTALL(FILES vegastrike.xpm DESTINATION share/pixmaps)
-    INSTALL(FILES vslogo.xpm DESTINATION share/pixmaps)
     INSTALL(PROGRAMS pwcu DESTINATION ${CMAKE_INSTALL_BINDIR})
 ENDIF ()
 
@@ -202,9 +200,13 @@ ELSEIF (CMAKE_SYSTEM_NAME STREQUAL Linux)
     SET(CPACK_GENERATOR "TXZ")
 
     # "DEB"
+    STRING(REPLACE "-" "~" PWCU_LINUX_PKG_VERSION "${PWCU_PKG_VERSION_STR}")
     IF (VS_CAN_BUILD_DEB)
         MESSAGE(STATUS "Configuring Debian Packaging")
         SET(CPACK_DEBIAN_PACKAGE_NAME "pwcu")
+        SET(CPACK_DEBIAN_PACKAGE_ARCHITECTURE "all")
+        SET(CPACK_DEBIAN_PACKAGE_VERSION "${PWCU_LINUX_PKG_VERSION}")
+        SET(CPACK_DEBIAN_PACKAGE_PROVIDES "vs-pwcu-privateer")
         SET(CPACK_DEBIAN_PACKAGE_MAINTAINER "maintainers@vega-strike.org")
         SET(CPACK_DEBIAN_COMPRESSION_TYPE "bzip2")
         SET(CPACK_DEBIAN_PACKAGE_DEPENDS "vega-strike")
@@ -222,6 +224,9 @@ ELSEIF (CMAKE_SYSTEM_NAME STREQUAL Linux)
         SET(CPACK_RPM_PACKAGE_LICENSE "GPLv3+")
         SET(CPACK_RPM_PACKAGE_URL "https://www.vega-strike.org")
         SET(CPACK_RPM_PACKAGE_NAME "pwcu")
+        SET(CPACK_RPM_PACKAGE_ARCHITECTURE "noarch")
+        SET(CPACK_RPM_PACKAGE_VERSION "${PWCU_LINUX_PKG_VERSION}")
+        SET(CPACK_RPM_PACKAGE_PROVIDES "vs-pwcu-privateer = %{version}-%{release}")
         SET(CPACK_RPM_PACKAGE_REQUIRES "Vega-Strike")
 
         # Figure out the filename
